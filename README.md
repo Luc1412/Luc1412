@@ -66,10 +66,10 @@
   <summary>:zap: Recent Github Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#46](https://github.com/eduMFA/authenticator/pull/46#issuecomment-7279653407) in [eduMFA/authenticator](https://github.com/eduMFA/authenticator)
-2. 🔒 Closed issue [#30](https://github.com/eduMFA/authenticator/issues/30) in [eduMFA/authenticator](https://github.com/eduMFA/authenticator)
-3. ❌ Closed PR [#46](https://github.com/eduMFA/authenticator/pull/46) in [eduMFA/authenticator](https://github.com/eduMFA/authenticator)
-4. ℹ️ Assigned PR [#1432](https://github.com/eduMFA/eduMFA/pull/1432) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
+1. 🚀 Published release [beta/1.0.0-beta.9](https://github.com/eduMFA/push/releases/tag/beta/1.0.0-beta.9) in [eduMFA/push](https://github.com/eduMFA/push)
+2. 🔒 Closed issue [#876](https://github.com/eduMFA/eduMFA/issues/876) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
+3. 🎉 Merged PR [#1361](https://github.com/eduMFA/eduMFA/pull/1361) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
+4. 🗣 Commented on [#1432](https://github.com/eduMFA/eduMFA/pull/1432#issuecomment-7318786853) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
 <!--END_SECTION:activity-->
 
 </details>
