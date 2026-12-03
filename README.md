@@ -66,10 +66,10 @@
   <summary>:zap: Recent Github Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 🚀 Published release [beta/1.0.0-beta.9](https://github.com/eduMFA/push/releases/tag/beta/1.0.0-beta.9) in [eduMFA/push](https://github.com/eduMFA/push)
-2. 🔒 Closed issue [#876](https://github.com/eduMFA/eduMFA/issues/876) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
-3. 🎉 Merged PR [#1361](https://github.com/eduMFA/eduMFA/pull/1361) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
-4. 🗣 Commented on [#1432](https://github.com/eduMFA/eduMFA/pull/1432#issuecomment-7318786853) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
+1. ℹ️ Labeled PR [#981](https://github.com/eduMFA/eduMFA/pull/981) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
+2. 💪 Opened PR [#1438](https://github.com/eduMFA/eduMFA/pull/1438) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
+3. ℹ️ Unassigned PR [#1431](https://github.com/eduMFA/eduMFA/pull/1431) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
+4. ℹ️ Assigned PR [#1431](https://github.com/eduMFA/eduMFA/pull/1431) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
 <!--END_SECTION:activity-->
 
 </details>
