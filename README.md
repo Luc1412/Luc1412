@@ -66,10 +66,10 @@
   <summary>:zap: Recent Github Activity</summary>
   
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#1437](https://github.com/eduMFA/eduMFA/pull/1437) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
-2. 🎉 Merged PR [#23](https://github.com/eduMFA/push/pull/23) in [eduMFA/push](https://github.com/eduMFA/push)
-3. ℹ️ Labeled PR [#981](https://github.com/eduMFA/eduMFA/pull/981) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
-4. 💪 Opened PR [#1438](https://github.com/eduMFA/eduMFA/pull/1438) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
+1. 🎉 Merged PR [#1432](https://github.com/eduMFA/eduMFA/pull/1432) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
+2. 🔒 Closed issue [#1430](https://github.com/eduMFA/eduMFA/issues/1430) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
+3. 🔒 Closed issue [#867](https://github.com/eduMFA/eduMFA/issues/867) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
+4. 🎉 Merged PR [#981](https://github.com/eduMFA/eduMFA/pull/981) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
 <!--END_SECTION:activity-->
 
 </details>
