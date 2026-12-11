@@ -66,10 +66,10 @@
   <summary>:zap: Recent Github Activity</summary>
   
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#1453](https://github.com/eduMFA/eduMFA/issues/1453) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
-2. 🔒 Closed issue [#1451](https://github.com/eduMFA/eduMFA/issues/1451) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
-3. ℹ️ Assigned PR [#1449](https://github.com/eduMFA/eduMFA/pull/1449) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
-4. ℹ️ Assigned PR [#1448](https://github.com/eduMFA/eduMFA/pull/1448) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
+1. ℹ️ Assigned PR [#1462](https://github.com/eduMFA/eduMFA/pull/1462) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
+2. 💪 Opened PR [#1462](https://github.com/eduMFA/eduMFA/pull/1462) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
+3. ℹ️ Assigned PR [#1461](https://github.com/eduMFA/eduMFA/pull/1461) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
+4. 💪 Opened PR [#1461](https://github.com/eduMFA/eduMFA/pull/1461) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
 <!--END_SECTION:activity-->
 
 </details>
