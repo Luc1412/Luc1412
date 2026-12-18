@@ -66,10 +66,10 @@
   <summary>:zap: Recent Github Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#633](https://github.com/eduMFA/Web/pull/633) in [eduMFA/Web](https://github.com/eduMFA/Web)
-2. 🔒 Closed issue [#1187](https://github.com/eduMFA/eduMFA/issues/1187) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
-3. 🔒 Closed issue [#1455](https://github.com/eduMFA/eduMFA/issues/1455) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
-4. 🎉 Merged PR [#1462](https://github.com/eduMFA/eduMFA/pull/1462) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
+1. 🗣 Commented on [#89](https://github.com/eduMFA/authenticator/issues/89#issuecomment-7844019866) in [eduMFA/authenticator](https://github.com/eduMFA/authenticator)
+2. 🔒 Closed issue [#89](https://github.com/eduMFA/authenticator/issues/89) in [eduMFA/authenticator](https://github.com/eduMFA/authenticator)
+3. 🗣 Commented on [#69](https://github.com/eduMFA/authenticator/issues/69#issuecomment-7842634543) in [eduMFA/authenticator](https://github.com/eduMFA/authenticator)
+4. 🔒 Closed issue [#69](https://github.com/eduMFA/authenticator/issues/69) in [eduMFA/authenticator](https://github.com/eduMFA/authenticator)
 <!--END_SECTION:activity-->
 
 </details>
