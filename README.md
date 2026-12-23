@@ -66,10 +66,10 @@
   <summary>:zap: Recent Github Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#41](https://github.com/eduMFA/push/pull/41) in [eduMFA/push](https://github.com/eduMFA/push)
-2. 💪 Opened PR [#40](https://github.com/eduMFA/push/pull/40) in [eduMFA/push](https://github.com/eduMFA/push)
-3. 🗣 Commented on [#89](https://github.com/eduMFA/authenticator/issues/89#issuecomment-7844019866) in [eduMFA/authenticator](https://github.com/eduMFA/authenticator)
-4. 🔒 Closed issue [#89](https://github.com/eduMFA/authenticator/issues/89) in [eduMFA/authenticator](https://github.com/eduMFA/authenticator)
+1. 💪 Opened PR [#145](https://github.com/EasyFortniteStats/image-api/pull/145) in [EasyFortniteStats/image-api](https://github.com/EasyFortniteStats/image-api)
+2. 🎉 Merged PR [#41](https://github.com/eduMFA/push/pull/41) in [eduMFA/push](https://github.com/eduMFA/push)
+3. 🎉 Merged PR [#40](https://github.com/eduMFA/push/pull/40) in [eduMFA/push](https://github.com/eduMFA/push)
+4. 💪 Opened PR [#41](https://github.com/eduMFA/push/pull/41) in [eduMFA/push](https://github.com/eduMFA/push)
 <!--END_SECTION:activity-->
 
 </details>
