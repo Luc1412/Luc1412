@@ -66,10 +66,10 @@
   <summary>:zap: Recent Github Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#146](https://github.com/EasyFortniteStats/image-api/pull/146) in [EasyFortniteStats/image-api](https://github.com/EasyFortniteStats/image-api)
-2. 💪 Opened PR [#43](https://github.com/eduMFA/push/pull/43) in [eduMFA/push](https://github.com/eduMFA/push)
-3. 🚀 Published release [beta/1.0.0-beta.10](https://github.com/eduMFA/push/releases/tag/beta/1.0.0-beta.10) in [eduMFA/push](https://github.com/eduMFA/push)
-4. 💪 Opened PR [#145](https://github.com/EasyFortniteStats/image-api/pull/145) in [EasyFortniteStats/image-api](https://github.com/EasyFortniteStats/image-api)
+1. 💪 Opened PR [#147](https://github.com/EasyFortniteStats/image-api/pull/147) in [EasyFortniteStats/image-api](https://github.com/EasyFortniteStats/image-api)
+2. 💪 Opened PR [#146](https://github.com/EasyFortniteStats/image-api/pull/146) in [EasyFortniteStats/image-api](https://github.com/EasyFortniteStats/image-api)
+3. 💪 Opened PR [#43](https://github.com/eduMFA/push/pull/43) in [eduMFA/push](https://github.com/eduMFA/push)
+4. 🚀 Published release [beta/1.0.0-beta.10](https://github.com/eduMFA/push/releases/tag/beta/1.0.0-beta.10) in [eduMFA/push](https://github.com/eduMFA/push)
 <!--END_SECTION:activity-->
 
 </details>
