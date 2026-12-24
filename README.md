@@ -66,10 +66,10 @@
   <summary>:zap: Recent Github Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#145](https://github.com/EasyFortniteStats/image-api/pull/145) in [EasyFortniteStats/image-api](https://github.com/EasyFortniteStats/image-api)
-2. 🎉 Merged PR [#41](https://github.com/eduMFA/push/pull/41) in [eduMFA/push](https://github.com/eduMFA/push)
-3. 🎉 Merged PR [#40](https://github.com/eduMFA/push/pull/40) in [eduMFA/push](https://github.com/eduMFA/push)
-4. 💪 Opened PR [#41](https://github.com/eduMFA/push/pull/41) in [eduMFA/push](https://github.com/eduMFA/push)
+1. 💪 Opened PR [#43](https://github.com/eduMFA/push/pull/43) in [eduMFA/push](https://github.com/eduMFA/push)
+2. 🚀 Published release [beta/1.0.0-beta.10](https://github.com/eduMFA/push/releases/tag/beta/1.0.0-beta.10) in [eduMFA/push](https://github.com/eduMFA/push)
+3. 💪 Opened PR [#145](https://github.com/EasyFortniteStats/image-api/pull/145) in [EasyFortniteStats/image-api](https://github.com/EasyFortniteStats/image-api)
+4. 🎉 Merged PR [#41](https://github.com/eduMFA/push/pull/41) in [eduMFA/push](https://github.com/eduMFA/push)
 <!--END_SECTION:activity-->
 
 </details>
