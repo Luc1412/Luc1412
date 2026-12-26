@@ -66,10 +66,10 @@
   <summary>:zap: Recent Github Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#152](https://github.com/EasyFortniteStats/image-api/pull/152) in [EasyFortniteStats/image-api](https://github.com/EasyFortniteStats/image-api)
-2. 💪 Opened PR [#152](https://github.com/EasyFortniteStats/image-api/pull/152) in [EasyFortniteStats/image-api](https://github.com/EasyFortniteStats/image-api)
-3. 🎉 Merged PR [#149](https://github.com/EasyFortniteStats/image-api/pull/149) in [EasyFortniteStats/image-api](https://github.com/EasyFortniteStats/image-api)
-4. 💪 Opened PR [#149](https://github.com/EasyFortniteStats/image-api/pull/149) in [EasyFortniteStats/image-api](https://github.com/EasyFortniteStats/image-api)
+1. 💪 Opened PR [#156](https://github.com/EasyFortniteStats/image-api/pull/156) in [EasyFortniteStats/image-api](https://github.com/EasyFortniteStats/image-api)
+2. ❌ Closed PR [#145](https://github.com/EasyFortniteStats/image-api/pull/145) in [EasyFortniteStats/image-api](https://github.com/EasyFortniteStats/image-api)
+3. 💪 Opened PR [#155](https://github.com/EasyFortniteStats/image-api/pull/155) in [EasyFortniteStats/image-api](https://github.com/EasyFortniteStats/image-api)
+4. 🎉 Merged PR [#152](https://github.com/EasyFortniteStats/image-api/pull/152) in [EasyFortniteStats/image-api](https://github.com/EasyFortniteStats/image-api)
 <!--END_SECTION:activity-->
 
 </details>
