@@ -66,10 +66,10 @@
   <summary>:zap: Recent Github Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#1470](https://github.com/eduMFA/eduMFA/issues/1470) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
-2. 🎉 Merged PR [#160](https://github.com/EasyFortniteStats/image-api/pull/160) in [EasyFortniteStats/image-api](https://github.com/EasyFortniteStats/image-api)
-3. 🎉 Merged PR [#162](https://github.com/EasyFortniteStats/image-api/pull/162) in [EasyFortniteStats/image-api](https://github.com/EasyFortniteStats/image-api)
-4. 💪 Opened PR [#163](https://github.com/EasyFortniteStats/image-api/pull/163) in [EasyFortniteStats/image-api](https://github.com/EasyFortniteStats/image-api)
+1. 💪 Opened PR [#164](https://github.com/EasyFortniteStats/image-api/pull/164) in [EasyFortniteStats/image-api](https://github.com/EasyFortniteStats/image-api)
+2. 🔒 Closed issue [#1470](https://github.com/eduMFA/eduMFA/issues/1470) in [eduMFA/eduMFA](https://github.com/eduMFA/eduMFA)
+3. 🎉 Merged PR [#160](https://github.com/EasyFortniteStats/image-api/pull/160) in [EasyFortniteStats/image-api](https://github.com/EasyFortniteStats/image-api)
+4. 🎉 Merged PR [#162](https://github.com/EasyFortniteStats/image-api/pull/162) in [EasyFortniteStats/image-api](https://github.com/EasyFortniteStats/image-api)
 <!--END_SECTION:activity-->
 
 </details>
